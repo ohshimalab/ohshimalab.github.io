@@ -15,6 +15,6 @@ draft: false
 
 書誌情報は以下の通りです。
 
-- Wakana Kuwata, Ryota Mibayashi, Masanori Tani, Hiroaki Ohshima: "Japanese Handwriting Generation Based on Human Preference Feedback Using Direct Preference Optimization", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arxiv](https://arxiv.org/abs/2610.14743)
-- Maho Kinoshita, Wakana Kuwata, Ryota Mibayashi, Hiroaki Ohshima: "Analyzing Atypical Local Features in Museum Artifacts using Generative Image Inpainting", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arxiv](https://arxiv.org/abs/2611.28549)
-- Mifu Matsumoto, Yuki Nakanishi, Tomoya Hashiguchi,Hiroaki Ohshima: "Structured Maps for Landmark-Based Route Instructions with LLMs", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arxiv](https://arxiv.org/abs/2610.36582)
+- Wakana Kuwata, Ryota Mibayashi, Masanori Tani, Hiroaki Ohshima: "Japanese Handwriting Generation Based on Human Preference Feedback Using Direct Preference Optimization", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arXiv](https://arxiv.org/abs/2610.14743)
+- Maho Kinoshita, Wakana Kuwata, Ryota Mibayashi, Hiroaki Ohshima: "Analyzing Atypical Local Features in Museum Artifacts using Generative Image Inpainting", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arXiv](https://arxiv.org/abs/2611.28549)
+- Mifu Matsumoto, Yuki Nakanishi, Tomoya Hashiguchi,Hiroaki Ohshima: "Structured Maps for Landmark-Based Route Instructions with LLMs", Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026. [arXiv](https://arxiv.org/abs/2610.36582)

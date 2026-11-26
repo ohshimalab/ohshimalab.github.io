@@ -33,6 +33,9 @@ export function publicationLinks(p: Publication) {
   const links: { label: string; url: string }[] = [];
   const doi = p.doi.replace(/^https?:\/\/(?:dx\.)?doi\.org\//i, '');
   if (/^10\.\d{4,9}\//.test(doi)) links.push({ label: 'DOI', url: `https://doi.org/${doi}` });
-  if (/^https?:\/\//i.test(p.url) && !links.some(link => link.url === p.url)) links.push({ label: '関連ページ', url: p.url });
+  if (/^https?:\/\//i.test(p.url) && !links.some(link => link.url === p.url)) {
+    const label = /^https?:\/\/(?:www\.)?arxiv\.org\//i.test(p.url) ? '[arXiv]' : '関連ページ';
+    links.push({ label, url: p.url });
+  }
   return links;
 }
